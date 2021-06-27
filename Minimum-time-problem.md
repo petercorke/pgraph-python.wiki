@@ -1,4 +1,7 @@
-The example in the README can be modified to be a minimum-problem
+The example in the README can be modified to be a minimum-time problem.  We need to:
+
+- change the edge cost to be in units of time, not distance
+- change the heuristic used by A*
 
 ```
 import json
