@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Minimum time problem](Minimum-time-problem)
-- [Under the hood](Under-the-hood)
 - [Metrics](Metrics)
 - [Subclassing edges and vertices](Subclassing-edges-and-vertices)
 - [Relationship to the MATLAB version](Relationship-to-the-MATLAB-version)
